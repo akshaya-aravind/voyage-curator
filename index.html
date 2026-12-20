@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Voyage Curator is your guide to thoughtful journeys across Kerala, India and the world. Discover destinations, experiences and travel inspiration.">
+  <meta name="theme-color" content="#172b29">
+  <title>VOYAGE CURATOR — Curated Journeys</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Voyage Curator home">VOYAGE <span>CURATOR.</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false" aria-controls="primaryNav"><span></span><span></span></button>
+    <nav class="nav" id="primaryNav" aria-label="Main navigation">
+      <a href="#destinations">Destinations</a>
+      <a href="#experiences">Experiences</a>
+      <a href="#journal">Journal</a>
+      <a href="#about">Our story</a>
+      <a class="nav-cta" href="#contact">Plan a journey <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="hero-image" role="img" aria-label="Mountain lake surrounded by dramatic alpine scenery"></div>
+      <div class="hero-shade"></div>
+      <div class="hero-content wrap">
+        <p class="eyebrow light">THE ART OF TRAVEL · EST. FOR THE CURIOUS</p>
+        <h1>Go beyond<br><em>the expected.</em></h1>
+        <p class="hero-copy">Thoughtfully collected places, memorable experiences and journeys that stay with you long after you return.</p>
+        <div class="hero-actions">
+          <a class="button button-gold" href="#destinations">Explore destinations <span>↗</span></a>
+          <a class="text-link light-link" href="#about">Discover our philosophy</a>
+        </div>
+      </div>
+      <div class="hero-foot wrap"><span>KERALA · INDIA · THE WORLD</span><span>01 — A WORLD OF POSSIBILITY</span></div>
+    </section>
+
+    <section class="intro-section section-pad wrap">
+      <p class="eyebrow">A MORE CONSIDERED WAY TO WANDER</p>
+      <h2>Not just places.<br><em>Stories worth travelling for.</em></h2>
+      <p class="intro-copy">From quiet backwaters and mountain hideaways to storied cities and faraway shores, find inspiration for a journey that feels entirely your own.</p>
+    </section>
+
+    <section class="destinations-section section-pad" id="destinations">
+      <div class="wrap">
+        <div class="section-head">
+          <div><p class="eyebrow">THE WORLD, WELL DISCOVERED</p><h2>Find your somewhere.</h2></div>
+          <p class="section-note">A handpicked starting point<br>for your next great story.</p>
+        </div>
+        <div class="discovery-bar">
+          <label class="search-box"><span aria-hidden="true">⌕</span><input id="destinationSearch" type="search" placeholder="Search a place or experience…" autocomplete="off"><kbd>/</kbd></label>
+          <div class="filter-list" role="group" aria-label="Filter destinations by region">
+            <button class="filter-btn active" data-region="All" aria-pressed="true">All places</button>
+            <button class="filter-btn" data-region="Kerala" aria-pressed="false">Kerala</button>
+            <button class="filter-btn" data-region="India" aria-pressed="false">India</button>
+            <button class="filter-btn" data-region="World" aria-pressed="false">The world</button>
+          </div>
+        </div>
+        <div class="results-meta"><span id="resultCount" aria-live="polite">12 destinations</span><span>SELECT A PLACE TO EXPLORE ↗</span></div>
+        <div class="destination-grid" id="destinationGrid"></div>
+        <div class="empty-state" id="noResults" hidden><span>✳</span><h3>No places found just yet.</h3><p>Try another destination or clear your filters.</p><button class="button button-dark" id="clearFilters">Clear filters</button></div>
+      </div>
+    </section>
+
+    <section class="experience-section section-pad wrap" id="experiences">
+      <div class="section-head">
+        <div><p class="eyebrow">FOLLOW YOUR CURIOSITY</p><h2>Travel by feeling.</h2></div>
+        <p class="section-note">Every traveller has a different<br>idea of extraordinary.</p>
+      </div>
+      <div class="experience-grid">
+        <a class="experience-card exp-coast" href="#destinations" data-experience="Beaches"><span class="exp-number">01 / SLOW DOWN</span><div><h3>Coastal<br>escapes</h3><span>Salt air & open horizons ↗</span></div></a>
+        <a class="experience-card exp-mountain" href="#destinations" data-experience="Mountains"><span class="exp-number">02 / FIND STILLNESS</span><div><h3>Mountain<br>retreats</h3><span>Closer to the clouds ↗</span></div></a>
+        <a class="experience-card exp-culture" href="#destinations" data-experience="Heritage"><span class="exp-number">03 / LOOK CLOSER</span><div><h3>Culture &<br>heritage</h3><span>Stories in every street ↗</span></div></a>
+        <a class="experience-card exp-nature" href="#destinations" data-experience="Nature"><span class="exp-number">04 / WANDER WILD</span><div><h3>Nature<br>unplugged</h3><span>Take the scenic route ↗</span></div></a>
+      </div>
+    </section>
+
+    <section class="manifesto-section" id="about">
+      <div class="manifesto-image"></div>
+      <div class="manifesto-copy">
+        <p class="eyebrow light">OUR POINT OF VIEW</p>
+        <h2>Travel is not a checklist.<br><em>It's a way of seeing.</em></h2>
+        <p>VOYAGE CURATOR is an independent travel discovery concept for people who want to experience more than the obvious. We bring destinations, local character and thoughtful inspiration together in one place.</p>
+        <p>Start with a place that calls to you. Follow the details. Make the journey your own.</p>
+        <a href="#contact" class="text-link light-link">Let's imagine your next journey ↗</a>
+      </div>
+    </section>
+
+    <section class="journal-section section-pad wrap" id="journal">
+      <div class="section-head"><div><p class="eyebrow">NOTES FROM ELSEWHERE</p><h2>A little travel inspiration.</h2></div><p class="section-note">Ideas to take with you,<br>wherever you go.</p></div>
+      <div class="journal-grid">
+        <article class="journal-card"><img src="https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?w=900&q=85" alt="Kerala backwater landscape" loading="lazy"><p class="eyebrow">KERALA · SLOW TRAVEL</p><h3>Let the backwaters set the pace.</h3><p>Trade the rush for a quieter view of life along Kerala's waterways.</p><a href="destination.html?place=alleppey" class="text-link">Explore Alleppey ↗</a></article>
+        <article class="journal-card"><img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=900&q=85" alt="Bali tropical temple and greenery" loading="lazy"><p class="eyebrow">INDONESIA · ISLAND LIFE</p><h3>Find your own rhythm in Bali.</h3><p>From green inland landscapes to ocean-facing temples, let curiosity lead.</p><a href="destination.html?place=bali" class="text-link">Explore Bali ↗</a></article>
+        <article class="journal-card"><img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=900&q=85" alt="Paris rooftops and Eiffel Tower" loading="lazy"><p class="eyebrow">FRANCE · CITY NOTES</p><h3>Take the long way through Paris.</h3><p>Leave room for unplanned turns, neighbourhood cafés and small discoveries.</p><a href="destination.html?place=paris" class="text-link">Explore Paris ↗</a></article>
+      </div>
+    </section>
+
+    <section class="contact-section section-pad" id="contact">
+      <div class="contact-inner wrap">
+        <p class="eyebrow light">YOUR NEXT CHAPTER STARTS HERE</p>
+        <h2>Where will your<br><em>curiosity take you?</em></h2>
+        <p>Tell us what kind of journey you're dreaming about. We'll help you turn the first thought into a travel brief.</p>
+        <a class="button button-gold" href="mailto:hello@voyagecurator.example?subject=My%20Voyage%20Curator%20travel%20enquiry">Start an enquiry <span>↗</span></a>
+        <small>Before publishing, replace the demo email address in index.html with your own.</small>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-top wrap"><a class="brand brand-footer" href="index.html">VOYAGE <span>CURATOR.</span></a><p>Curated journeys. Unforgettable stories.</p><a href="#home" class="back-top">BACK TO TOP ↑</a></div>
+    <div class="footer-bottom wrap"><span>© <span id="year"></span> VOYAGE CURATOR</span><span>MADE FOR THE CURIOUS.</span><span>TRAVEL WITH INTENTION.</span></div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
